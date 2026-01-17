@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmetic & Gift Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💎 Cosmetic & Gift Shop</h1>
+    <p>Couple Chains • Gifts • Ornaments</p>
+</header>
+
+<section class="products">
+    <div class="product">
+        <img src="images/couple-chain.jpg">
+        <h3>Couple Chain</h3>
+        <p>₹499</p>
+        <button onclick="selectProduct('Couple Chain', 499)">Buy</button>
+    </div>
+
+    <div class="product">
+        <img src="images/couple-gift.jpg">
+        <h3>Couple Gift Set</h3>
+        <p>₹799</p>
+        <button onclick="selectProduct('Couple Gift Set', 799)">Buy</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ornament.jpg">
+        <h3>Simple Ornament</h3>
+        <p>₹299</p>
+        <button onclick="selectProduct('Simple Ornament', 299)">Buy</button>
+    </div>
+</section>
+
+<section class="order">
+<h2>Order Details</h2>
+
+<form onsubmit="placeOrder(event)">
+    <input id="product" placeholder="Product" readonly required>
+    <input id="price" placeholder="Price" readonly>
+
+    <input id="name" placeholder="Customer Name" required>
+    <input id="phone" placeholder="Phone Number" required>
+    <textarea id="address" placeholder="Delivery Address" required></textarea>
+
+    <select id="payment">
+        <option value="Cash on Delivery">Cash on Delivery</option>
+        <option value="UPI Payment">UPI Payment</option>
+    </select>
+
+    <button type="submit">Place Order</button>
+</form>
+
+<button class="whatsapp" onclick="sendWhatsApp()">📲 Order via WhatsApp</button>
+
+<p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
